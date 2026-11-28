@@ -1,0 +1,216 @@
+{
+ "title": "巨浪与鲸",
+ "window": [
+  0,
+  270,
+  1080,
+  1160
+ ],
+ "timeline": {
+  "open": [
+   0.45,
+   0.85
+  ],
+  "overshoot": 1.0
+ },
+ "background": {
+  "src": "layers/background.jpg",
+  "push": 0.07,
+  "anchor": [
+   0.78,
+   0.65
+  ]
+ },
+ "layers": [
+  {
+   "src": "layers/tail.webp",
+   "scale": 0.9,
+   "left": 79,
+   "top": 78,
+   "shadow": {
+    "dx": -18,
+    "dy": 26,
+    "blur": 18,
+    "alpha": 0.24,
+    "color": [
+     26,
+     44,
+     70
+    ]
+   },
+   "breakout": {
+    "top": true
+   },
+   "motions": [
+    {
+     "type": "rise",
+     "offset": [
+      0,
+      40
+     ]
+    },
+    {
+     "type": "lunge",
+     "anchor": [
+      600,
+      868.9
+     ],
+     "from_scale": 0.5,
+     "from_angle": 8,
+     "idle": {
+      "angle": 1.3,
+      "period": 1.5,
+      "from": [
+       1.3,
+       1.8
+      ]
+     },
+     "region": [
+      [
+       {
+        "type": "ramp",
+        "axis": "y",
+        "from": 860,
+        "to": 530
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "src": "layers/waves.webp",
+   "scale": 0.9,
+   "left": -110,
+   "top": 78,
+   "shadow": {
+    "dx": -18,
+    "dy": 26,
+    "blur": 18,
+    "alpha": 0.24,
+    "color": [
+     26,
+     44,
+     70
+    ]
+   },
+   "breakout": {
+    "top": true
+   },
+   "motions": [
+    {
+     "type": "rise",
+     "offset": [
+      0,
+      40
+     ]
+    },
+    {
+     "type": "sway",
+     "region": [
+      [
+       {
+        "type": "ramp",
+        "axis": "y",
+        "from": 900,
+        "to": 1050
+       },
+       {
+        "type": "outside_polygon",
+        "points": [
+         [
+          305,
+          815
+         ],
+         [
+          390,
+          778
+         ],
+         [
+          545,
+          800
+         ],
+         [
+          700,
+          855
+         ],
+         [
+          840,
+          925
+         ],
+         [
+          915,
+          1040
+         ],
+         [
+          865,
+          1140
+         ],
+         [
+          715,
+          1215
+         ],
+         [
+          535,
+          1175
+         ],
+         [
+          375,
+          1060
+         ],
+         [
+          295,
+          905
+         ]
+        ],
+        "feather": 60
+       }
+      ]
+     ],
+     "dx": {
+      "amp": 7,
+      "along": "x",
+      "wavelength": 95,
+      "speed": -5,
+      "phase": -13.4292,
+      "space": "source"
+     },
+     "dy": {
+      "amp": 11,
+      "along": "x",
+      "wavelength": 75,
+      "speed": -7,
+      "phase": -21,
+      "space": "source"
+     }
+    }
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "type": "splash",
+   "seed": 8,
+   "scale": 0.8333,
+   "box": [
+    364,
+    411,
+    814,
+    586
+   ],
+   "center_x": 597
+  }
+ ],
+ "static_regions": [
+  {
+   "name": "whale head",
+   "layer": 1,
+   "box": [
+    430,
+    860,
+    780,
+    1120
+   ]
+  }
+ ]
+}

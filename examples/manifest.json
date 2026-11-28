@@ -1,0 +1,54 @@
+{
+ "cat/layers/background.jpg": {
+  "sha256": "2fa9ba89d96624d483dd12f7c397eb14c2e59a2240d8e710191479928462262d",
+  "bytes": 932551
+ },
+ "cat/layers/subject.webp": {
+  "sha256": "eed52edd937b0252211722bbb5d6cdfea0f78269047f99c27cda29d6b3fdb08e",
+  "bytes": 321476
+ },
+ "claude/layers/background.jpg": {
+  "sha256": "84a081a87430902d50795a234adb498e01c9f13193f3ae4fc41da783b508ff48",
+  "bytes": 259092
+ },
+ "claude/layers/subject.webp": {
+  "sha256": "5ba0699b5bf2117cb66a5de6ad685a18ae2f4fbab332d37e4a6225977b1d3e7e",
+  "bytes": 666996
+ },
+ "noodle/layers/background.jpg": {
+  "sha256": "bba968d82ff11252e02e849d93359040767383d194cc42a1c00dc659100bbe45",
+  "bytes": 422227
+ },
+ "noodle/layers/subject.webp": {
+  "sha256": "36ad614ac99aff4fd757e2a9f20fc9b65e17514c5c12bc8f07e50b0b2849fb6b",
+  "bytes": 273532
+ },
+ "town/layers/background.jpg": {
+  "sha256": "c1e825de734b998f0c475b549d9b685e1e1a93822619b7f096556b22a0b7c4d0",
+  "bytes": 223394
+ },
+ "town/layers/boat.webp": {
+  "sha256": "f43df0c843b6c0a167b16c8ca08820e0fc1c42d267dd89cfd78a9f5a25f883c8",
+  "bytes": 467648
+ },
+ "town/layers/lantern.webp": {
+  "sha256": "f61020022d3900bde35ba183ed1977e69b8e39fd9f87c4f638b3802f2827af08",
+  "bytes": 289450
+ },
+ "town/layers/town.webp": {
+  "sha256": "471bc94526d4ccb455c64539385396f8c801e54d4712d6080bf78466cf4d9fa8",
+  "bytes": 538602
+ },
+ "whale/layers/background.jpg": {
+  "sha256": "3573c70cb8e9bfb2768b0769092c38a611241652df44f4517d66486d7f1828b3",
+  "bytes": 787871
+ },
+ "whale/layers/tail.webp": {
+  "sha256": "ffcede486e90edb65b3a9c062893b632e6895dfe6ef174898f36eafd58f60aca",
+  "bytes": 170234
+ },
+ "whale/layers/waves.webp": {
+  "sha256": "997a6ae46cf02d7caa707d8906ee6488ab5a390567afe18676823e3b83af1de7",
+  "bytes": 674240
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "title": "雨夜水巷",
+ "window": [
+  0,
+  270,
+  1080,
+  1160
+ ],
+ "timeline": {
+  "open": [
+   0.45,
+   1.1
+  ]
+ },
+ "background": {
+  "src": "layers/background.jpg",
+  "push": 0.06,
+  "anchor": [
+   0.5,
+   0.85
+  ]
+ },
+ "layers": [
+  {
+   "src": "layers/town.webp",
+   "scale": 0.9,
+   "left": -24,
+   "top": 100,
+   "shadow": {
+    "dx": -16,
+    "dy": 24,
+    "blur": 20,
+    "alpha": 0.24,
+    "color": [
+     30,
+     36,
+     56
+    ]
+   },
+   "breakout": {
+    "top": true
+   },
+   "role": "scene",
+   "motions": [
+    {
+     "type": "grow",
+     "anchor": [
+      626.7,
+      1177.8
+     ],
+     "from_scale": 0.965,
+     "overshoot": 1.1
+    },
+    {
+     "type": "sway",
+     "region": [
+      [
+       {
+        "type": "polygon",
+        "points": [
+         [
+          -40,
+          1078
+         ],
+         [
+          170,
+          1018
+         ],
+         [
+          382,
+          978
+         ],
+         [
+          425,
+          938
+         ],
+         [
+          532,
+          868
+         ],
+         [
+          566,
+          856
+         ],
+         [
+          572,
+          806
+         ],
+         [
+          850,
+          836
+         ],
+         [
+          980,
+          852
+         ],
+         [
+          1110,
+          868
+         ],
+         [
+          1300,
+          898
+         ],
+         [
+          1300,
+          1300
+         ],
+         [
+          -40,
+          1300
+         ]
+        ],
+        "feather": 26
+       }
+      ]
+     ],
+     "dx": {
+      "amp": 1.5,
+      "along": "y",
+      "wavelength": 9,
+      "speed": 8
+     }
+    }
+   ]
+  },
+  {
+   "src": "layers/boat.webp",
+   "scale": 0.5,
+   "left": 500,
+   "top": 579,
+   "shadow": {
+    "dx": -18,
+    "dy": 30,
+    "blur": 20,
+    "alpha": 0.36,
+    "color": [
+     20,
+     34,
+     48
+    ]
+   },
+   "reveal": [
+    0.9,
+    1.5
+   ],
+   "contact_shadow": {
+    "at": [
+     508,
+     1366
+    ],
+    "radius": [
+     540,
+     110
+    ],
+    "alpha": 0.55
+   },
+   "motions": [
+    {
+     "type": "approach",
+     "time": [
+      0.2,
+      2.5
+     ],
+     "from_scale": 0.4,
+     "vanishing_point": [
+      380,
+      372
+     ],
+     "bob": {
+      "amp": 4.5,
+      "period": 1.1
+     }
+    }
+   ]
+  },
+  {
+   "src": "layers/lantern.webp",
+   "scale": 0.3,
+   "left": 775,
+   "top": -2,
+   "flip": true,
+   "shadow": {
+    "dx": -16,
+    "dy": 22,
+    "blur": 16,
+    "alpha": 0.22,
+    "color": [
+     40,
+     30,
+     40
+    ]
+   },
+   "reveal": false,
+   "motions": [
+    {
+     "type": "slide_in",
+     "from": [
+      460,
+      -540
+     ],
+     "time": [
+      0.45,
+      1.4
+     ]
+    },
+    {
+     "type": "sway",
+     "region": [
+      [
+       {
+        "type": "ramp",
+        "axis": "y",
+        "from": 456.7,
+        "to": 1106.7
+       }
+      ]
+     ],
+     "dx": {
+      "amp": 12,
+      "along": "x",
+      "wavelength": 166.667,
+      "speed": 3.696
+     }
+    }
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "type": "rain",
+   "seed": 9,
+   "count": 260,
+   "outside": 0
+  }
+ ]
+}

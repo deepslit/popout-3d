@@ -1,0 +1,137 @@
+{
+ "title": "扑出来的猫",
+ "window": [
+  0,
+  270,
+  1080,
+  1160
+ ],
+ "background": {
+  "src": "layers/background.jpg",
+  "anchor": [
+   0.5,
+   0.45
+  ],
+  "blur": 1.4,
+  "push": 0.09
+ },
+ "layers": [
+  {
+   "src": "layers/subject.webp",
+   "scale": 0.9932,
+   "left": 61,
+   "top": 96,
+   "shadow": {
+    "dx": -22,
+    "dy": 30,
+    "blur": 18,
+    "alpha": 0.23,
+    "color": [
+     41,
+     31,
+     36
+    ]
+   },
+   "motions": [
+    {
+     "type": "rise",
+     "offset": [
+      0,
+      70
+     ]
+    },
+    {
+     "type": "lunge",
+     "anchor": [
+      434,
+      613
+     ],
+     "from_scale": 0.66,
+     "max_progress": 1.05,
+     "idle": {
+      "scale": 0.012,
+      "period": 1.4,
+      "from": [
+       1.5,
+       2.0
+      ]
+     },
+     "region": [
+      [
+       {
+        "type": "gaussian",
+        "center": [
+         222,
+         907
+        ],
+        "sigma": 224
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "type": "petals",
+   "seed": 7,
+   "items": [
+    [
+     110,
+     330,
+     26,
+     2.2
+    ],
+    [
+     940,
+     420,
+     18,
+     0
+    ],
+    [
+     1000,
+     880,
+     24,
+     1.8
+    ],
+    [
+     150,
+     1290,
+     17,
+     0
+    ],
+    [
+     760,
+     190,
+     15,
+     0
+    ],
+    [
+     560,
+     1345,
+     20,
+     0
+    ],
+    [
+     320,
+     150,
+     13,
+     0
+    ]
+   ]
+  }
+ ],
+ "static_regions": [
+  {
+   "name": "face",
+   "layer": 0,
+   "box": [
+    366,
+    259,
+    578,
+    471
+   ]
+  }
+ ]
+}
