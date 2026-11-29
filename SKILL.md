@@ -40,9 +40,9 @@ Inspect any picture the user gave. Then send **one** short confirmation block (s
 |---|---|---|
 | A. Generate | this harness has an image-generation tool | generate subject and background |
 | B. Hand off | no image tool | give copy-ready prompts and exact file paths from [references/prompt-templates.md](./references/prompt-templates.md), then **stop and wait** |
-| C. User artwork | user supplies a subject on transparency or a flat colour | keep their pixels; matte locally; background from them or generated |
+| C. User artwork | user supplies a subject on transparency or on flat chroma green / blue / magenta | keep their pixels; matte locally; background from them or generated |
 
-Never degrade silently. If you cannot generate images, say so and switch to route B. A single photo with a busy background cannot pop out: ask for a subject cut-out or a flat-colour version, or offer to generate one.
+Never degrade silently. If you cannot generate images, say so and switch to route B. A single photo with a busy background cannot pop out: ask for a transparent cut-out or a version on flat green / blue / magenta (white or grey backdrops cannot be matted here), or offer to generate one.
 
 ### 2. Get the layers into `<workdir>/layers/`
 

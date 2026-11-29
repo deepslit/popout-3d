@@ -18,7 +18,7 @@ Tell your agent:
 
 > Install the skill https://github.com/deepslit/popout-3d and make a naked-eye 3D video of a shiba inu jumping at the camera.
 
-Works with or without an image generator: the agent generates the layers, or hands you copy-ready prompts, or uses your own transparent / flat-colour artwork without redrawing it. You approve a still layout before any video is rendered.
+Works with or without an image generator: the agent generates the layers, or hands you copy-ready prompts, or uses your own artwork (transparent, or on flat green / blue / magenta) without redrawing it. You approve a still layout before any video is rendered.
 
 ## Output
 
